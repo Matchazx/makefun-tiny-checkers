@@ -78,7 +78,7 @@ def O(mv,tm,sd):
 def C(b,w,k,sc,sd,qu,de,al,be,pl):
  global nd,ab
  nd+=1
- if nd>=8000:ab=1;return 0
+ if nd>=14000:ab=1;return 0
  if qu>=40:return 0
  mv=G_(b,w,k,sd)
  if not mv:return -MA+pl
